@@ -6,9 +6,9 @@
 
 Does removing the fastest 10% and slowest 10% of responses within each condition improve agreement between two test sessions, and does that improvement differ between Stroop and Flanker? This repository contains analysis code, aggregate evidence, fixed exploratory protocols and reproducibility checks. No participant-level data are bundled. The aim is to make the reasoning and computations inspectable, not to claim that trimming always improves measurement.
 
-[MIT license for selected original code](LICENSE.md) · [License scope](docs/LICENSING_SCOPE.md)
+[MIT license: 18 selected original Python files](LICENSE.md) · [License scope](docs/LICENSING_SCOPE.md)
 
-**Main finding:** All four original 10% contrasts favor Flanker in point estimates, but all four within-cohort simultaneous intervals include zero. Exploratory pooled contrast .073 [−.024, .170] (modified Hartung–Knapp; independence assumed). No universal improvement or validated alternative rule.
+**Main finding:** All four original 10% contrasts favor Flanker in point estimates, but all four within-cohort simultaneous intervals include zero. Descriptive pooled contrast .073 [−.024, .170] (modified Hartung–Knapp; independence assumed). With four settings and potentially overlapping Hedge samples, the heterogeneity estimate is unstable; a zero estimate does not establish homogeneity. No universal improvement or validated alternative rule.
 
 [New sensitivity report and four figures](analysis/METHODS_EXTENSION_RESULTS.md) · [Data-source screening](analysis/METHODS_SOURCE_SCREEN.md)
 
@@ -16,15 +16,17 @@ Does removing the fastest 10% and slowest 10% of responses within each condition
 
 ## Evidence
 
-Correct finite responses, 200–2,000 ms; minimum 15 trials per condition and session. Trimming is done separately per person, session and condition; agreement is a group-level statistic, not a guarantee of improved stability for each individual. The score is incongruent minus congruent response time. Compare arithmetic means with a 10% trim at each tail using ICC(A,1). The four original contrasts compare the gains for both tasks on the same people.
+Correct finite responses, 200–2,000 ms; minimum 15 trials per condition and session. Trimming is done separately per person, session and condition; agreement is a group-level statistic, not a guarantee of improved stability for each individual. The score is incongruent minus congruent response time. Compare arithmetic means with a 10% trim at each tail using ICC(A,1). The actual removed count is floor(0.10 × n) per tail: at n=15, two of 15 responses (13.33%) are removed in total, leaving 13. The four original contrasts compare the gains for both tasks on the same people.
 
-| Dataset | n | Difference in ICC gains | Nominal 95% interval |
-|---|---:|---:|---:|
-| Hedge 2018 S1 | 47 | +0.027 | [-0.100, 0.138] |
-| Hedge 2018 S2 | 60 | +0.091 | [-0.028, 0.228] |
-| Hedge 2019 | 47 | +0.069 | [-0.072, 0.188] |
-| Enkavi holdout | 60 | +0.097 | [0.0006, 0.207] |
-| WashU Stroop only (different estimand) | 25 | +0.004 | [-0.058, 0.074] |
+| Dataset | n | ICC gain contrast | Original nominal 95% CI | Within-cohort simultaneous 95% CI |
+|---|---:|---:|---|---|
+| Hedge 2018 S1 | 47 | +0.027 | [-0.100, 0.138] | [-0.157, 0.210] |
+| Hedge 2018 S2 | 60 | +0.091 | [-0.028, 0.228] | [-0.107, 0.289] |
+| Hedge 2019 | 47 | +0.069 | [-0.072, 0.188] | [-0.103, 0.241] |
+| Enkavi holdout | 60 | +0.097 | [0.0006, 0.207] | [-0.025, 0.220] |
+| WashU Stroop only (different estimand) | 25 | +0.004 | [-0.058, 0.074] | N/A |
+
+**Interval interpretation:** Original nominal intervals use the original bootstrap seed; only Enkavi narrowly excludes zero. The later simultaneous intervals use a separate fixed seed and cover four nonzero trim settings within each cohort, not all cohorts jointly. All four simultaneous 10% intervals include zero. WashU is Stroop only, so the paired contrast interval is not applicable.
 
 ![Original paired contrasts and separate Stroop-only check](figures/review/task-transfer.png)
 
@@ -39,10 +41,11 @@ Python 3.12. Install in an isolated virtual environment:
     python -m pip install -r requirements.txt -r requirements-epic.txt -r requirements-qa.txt -c constraints-validation.txt
     python -m scripts.qa
     python -m scripts.check_statistics
+    python -m scripts.check_presentation
     python -m unittest discover -s tests -v
     python -m unittest discover -s phase3/simulation/rt_synthetic_mechanisms -v
 
-These are offline checks and synthetic tests, not independent human validation. With lawful access, fetch source files to a **new directory outside the checkout**:
+These are offline checks and synthetic tests, not independent human validation. See [presentation and independent arithmetic audit](docs/PRESENTATION_AUDIT.md). With lawful access, fetch source files to a **new directory outside the checkout**:
 
     python -m scripts.reproduce fetch-inputs --data /external/new-inputs
     python -m scripts.reproduce replay --data /external/new-inputs --out /external/new-results

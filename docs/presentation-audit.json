@@ -1,0 +1,206 @@
+{
+  "readme_tables": 2,
+  "report_grid_rows": 20,
+  "contrast_identities": 4,
+  "scipy_trim_checks": 30,
+  "15_trial_trim_example": {
+    "removed_per_tail": 1,
+    "total_removed_fraction": 0.13333333333333333,
+    "remaining": 13
+  },
+  "conditional_pool": {
+    "mean": 0.07299455938028805,
+    "ci95": [
+      -0.023783308796873612,
+      0.1697724275574497
+    ],
+    "tau2_used": 0
+  },
+  "raw": {
+    "cohorts": {
+      "hedge1": {
+        "n": 47,
+        "rows": [
+          {
+            "trim": 0,
+            "flanker_a": 0.32915179994166616,
+            "stroop_a": 0.489182215006776,
+            "flanker_c": 0.3639108241862841,
+            "stroop_c": 0.5420802179894438,
+            "median_actual_removed": 0.0
+          },
+          {
+            "trim": 5,
+            "flanker_a": 0.3802307418869939,
+            "stroop_a": 0.5426029134003831,
+            "flanker_c": 0.408328927994682,
+            "stroop_c": 0.6094013900279167,
+            "median_actual_removed": 0.09523809523809523
+          },
+          {
+            "trim": 10,
+            "flanker_a": 0.41579883001442763,
+            "stroop_a": 0.549187890745964,
+            "flanker_c": 0.45103940228651174,
+            "stroop_c": 0.6258966702021976,
+            "median_actual_removed": 0.19626168224299065
+          },
+          {
+            "trim": 15,
+            "flanker_a": 0.4223494365734284,
+            "stroop_a": 0.5537073386766521,
+            "flanker_c": 0.46014013293609346,
+            "stroop_c": 0.6395459334223514,
+            "median_actual_removed": 0.29535864978902954
+          },
+          {
+            "trim": 20,
+            "flanker_a": 0.4191252615321883,
+            "stroop_a": 0.5674304997164688,
+            "flanker_c": 0.45802212861703745,
+            "stroop_c": 0.6546968089834367,
+            "median_actual_removed": 0.3963963963963964
+          }
+        ]
+      },
+      "hedge2": {
+        "n": 60,
+        "rows": [
+          {
+            "trim": 0,
+            "flanker_a": 0.5320790069698733,
+            "stroop_a": 0.5626074618664046,
+            "flanker_c": 0.5526090024007718,
+            "stroop_c": 0.6430854988812905,
+            "median_actual_removed": 0.0
+          },
+          {
+            "trim": 5,
+            "flanker_a": 0.6442813643813633,
+            "stroop_a": 0.5699336015980923,
+            "flanker_c": 0.6612108007081395,
+            "stroop_c": 0.6539924813778194,
+            "median_actual_removed": 0.09482758620689655
+          },
+          {
+            "trim": 10,
+            "flanker_a": 0.6374836571522474,
+            "stroop_a": 0.5769405831612126,
+            "flanker_c": 0.6547974402003544,
+            "stroop_c": 0.6612723973453971,
+            "median_actual_removed": 0.19555555555555557
+          },
+          {
+            "trim": 15,
+            "flanker_a": 0.6147250882519245,
+            "stroop_a": 0.5732011939379557,
+            "flanker_c": 0.6333916916233726,
+            "stroop_c": 0.6515544471828184,
+            "median_actual_removed": 0.29523809523809524
+          },
+          {
+            "trim": 20,
+            "flanker_a": 0.5701313057653384,
+            "stroop_a": 0.5711365884105077,
+            "flanker_c": 0.5889625534641005,
+            "stroop_c": 0.6486550970644296,
+            "median_actual_removed": 0.3961352657004831
+          }
+        ]
+      },
+      "btsrw_standard": {
+        "n": 47,
+        "rows": [
+          {
+            "trim": 0,
+            "flanker_a": 0.5394522910159322,
+            "stroop_a": 0.4390277396421951,
+            "flanker_c": 0.5577016746107109,
+            "stroop_c": 0.4723005522740819,
+            "median_actual_removed": 0.0
+          },
+          {
+            "trim": 5,
+            "flanker_a": 0.595442378919416,
+            "stroop_a": 0.44388450388012135,
+            "flanker_c": 0.6042912756948845,
+            "stroop_c": 0.4781993409530932,
+            "median_actual_removed": 0.09467455621301775
+          },
+          {
+            "trim": 10,
+            "flanker_a": 0.6201575494669384,
+            "stroop_a": 0.45067257626860113,
+            "flanker_c": 0.6268888121272524,
+            "stroop_c": 0.4848161649090584,
+            "median_actual_removed": 0.19444444444444445
+          },
+          {
+            "trim": 15,
+            "flanker_a": 0.624587983673037,
+            "stroop_a": 0.45509372540964477,
+            "flanker_c": 0.6291375219320772,
+            "stroop_c": 0.48793831302639995,
+            "median_actual_removed": 0.2937853107344633
+          },
+          {
+            "trim": 20,
+            "flanker_a": 0.624127400746267,
+            "stroop_a": 0.46048921774770873,
+            "flanker_c": 0.6277348500285413,
+            "stroop_c": 0.4920525001255318,
+            "median_actual_removed": 0.39520958083832336
+          }
+        ]
+      },
+      "enkavi_holdout": {
+        "n": 60,
+        "rows": [
+          {
+            "trim": 0,
+            "flanker_a": 0.3974102528483198,
+            "stroop_a": 0.5016499523056046,
+            "flanker_c": 0.41736371663602234,
+            "stroop_c": 0.5007514254059957,
+            "median_actual_removed": 0.0
+          },
+          {
+            "trim": 5,
+            "flanker_a": 0.4629798954690624,
+            "stroop_a": 0.5048285732158873,
+            "flanker_c": 0.4829961576515173,
+            "stroop_c": 0.5050652046347617,
+            "median_actual_removed": 0.0851063829787234
+          },
+          {
+            "trim": 10,
+            "flanker_a": 0.4769345676433258,
+            "stroop_a": 0.4837593143791376,
+            "flanker_c": 0.4968180795585481,
+            "stroop_c": 0.4842645825562194,
+            "median_actual_removed": 0.1702127659574468
+          },
+          {
+            "trim": 15,
+            "flanker_a": 0.5075203226670376,
+            "stroop_a": 0.4860697937442997,
+            "flanker_c": 0.5287330526863258,
+            "stroop_c": 0.48640572328512355,
+            "median_actual_removed": 0.2916666666666667
+          },
+          {
+            "trim": 20,
+            "flanker_a": 0.5291843709031627,
+            "stroop_a": 0.4844700944532264,
+            "flanker_c": 0.5506865334611515,
+            "stroop_c": 0.48433508173938017,
+            "median_actual_removed": 0.3829787234042553
+          }
+        ]
+      }
+    },
+    "verified_iccs": 80,
+    "verified_trim_fraction_summaries": 60,
+    "scope": "Independent scalar code on pinned normalized inputs; no new bootstrap, no human review"
+  }
+}

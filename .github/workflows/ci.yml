@@ -24,6 +24,7 @@ jobs:
       - run: python -m pip check
       - run: python -m scripts.qa
       - run: python -m scripts.check_statistics
+      - run: python -m scripts.check_presentation
       - run: python -m unittest discover -s tests -v
       - run: python -m unittest discover -s phase3/simulation/rt_synthetic_mechanisms -v
       - run: python -m ruff check analysis scripts tests/test_review_tools.py tests/test_epic_pin.py tests/test_epic_extension.py tests/test_validation_extension.py tests/test_methods_extension.py

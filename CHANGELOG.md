@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 | presentation and independent arithmetic cross-check
+- Added both nominal and simultaneous intervals in the two READMEs and clarified the distinct bootstrap families, descriptive pooling and actual trim counts.
+- Made the existing scoped 18-file MIT license visible in both introductions. No new license grant or change to scientific outputs.
+- Added separate scalar full-cell reconstruction and automated presentation checks; no claim of independent human review.
+
 ## 2026-12-07 | scoped code licensing
 - Activated MIT for original contributions in 18 explicitly listed Python files, limited to rights held by the repository owner. No data, figures, results, manuscript or third-party rights are granted. README and current licensing notices updated; scientific outputs unchanged.
 

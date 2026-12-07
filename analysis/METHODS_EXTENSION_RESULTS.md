@@ -117,7 +117,7 @@ Observed recorded-trial counts, accuracy, eligible counts and latency summaries 
 
 ## Descriptive synthesis
 
-Four original 10% contrasts; sampling SE estimated from the new shared-person bootstrap SD, not reconstructed from rounded CI limits. REML under independence and modified Hartung–Knapp t interval (scale floor 1). With four settings and potentially overlapping Hedge samples, the heterogeneity estimate is unstable; tau-squared=0 is a boundary, not evidence that true heterogeneity is zero. Common-effect and GLS normal intervals are sensitivity summaries under assumptions, not confirmatory tests.
+Four original 10% contrasts; sampling SE estimated from the new shared-person bootstrap SD, not reconstructed from rounded CI limits. REML under independence and modified Hartung–Knapp t interval (scale floor 1). With four settings and potentially overlapping Hedge samples (overlap has not been established), the heterogeneity estimate is highly uncertain; this pooled interval is descriptive only, not a population-wide inference; tau-squared=0 is a boundary, not evidence that true heterogeneity is zero. Common-effect and GLS normal intervals are sensitivity summaries under assumptions, not confirmatory tests.
 
 - Common effect: +0.073 [+0.013, +0.133].
 - REML + modified HK: +0.073 [-0.024, +0.170]; tau-squared = 0.000000.
@@ -142,3 +142,5 @@ These assumed correlations are scenarios, not measurements. WashU Stroop-only an
     python -m analysis.methods_extension.render --input analysis/methods_extension/results.json --out /external/new-plots
 
 No new human validation, independent validity criterion, license grant or institutional clearance. The original hypotheses and historical protocols remain untouched. Six historical replay checks are in [replay-verification](methods_extension/replay-verification.json).
+
+[Independent arithmetic and presentation audit](../docs/PRESENTATION_AUDIT.md): full-cell ICCs and actual trim fractions were recomputed separately on pinned inputs, with no change to the original results or intervals.
