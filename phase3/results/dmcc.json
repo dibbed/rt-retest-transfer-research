@@ -1,0 +1,37 @@
+{
+  "arithmetic_icc_a1": 0.38817394152161067,
+  "arithmetic_icc_c1": 0.38733818401278053,
+  "audit": {
+    "by_wave": {
+      "1": 27,
+      "2": 25
+    },
+    "common_rule_eligible": 24,
+    "correct_target_finite": 3477,
+    "eligible_trials_by_rule": {
+      "mad35_200_2000": 3258,
+      "mean_150_2500": 3375,
+      "mean_200_1500": 3314,
+      "mean_200_2000": 3365,
+      "mean_250_1200": 3137,
+      "median_200_2000": 3365,
+      "trim10_200_2000": 3365
+    },
+    "exact_duplicate_rows": 146,
+    "missing_rt": 92,
+    "paired": 25,
+    "raw_participants": 27,
+    "raw_trials": 3744
+  },
+  "ci95": [
+    -0.05831694590439823,
+    0.07421384742946763
+  ],
+  "delta": 0.004035845384862458,
+  "finite_replicates": 10000,
+  "matched_locked_n": 25,
+  "normalized_sha256": "a65d4e57104fcf1d34971cd28662bb9953ce7cbc437a96592582d1bde0047f78",
+  "scope": "independent university, Stroop only",
+  "trim_icc_a1": 0.3922097869064731,
+  "trim_icc_c1": 0.39107874447623664
+}

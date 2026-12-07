@@ -1,0 +1,6 @@
+# Phase 1 correction note — Phase 2
+Original files and original reported numbers remain intact. Do not silently replace the first protocol.
+
+1. The original numbered prose listed 250–1250-ms means and medians among candidates, inconsistent with the final exact cutoffs and executed code. The implemented rules and manuscript match the final ordered line. The winning trim rule is identical under the alternative literal interpretation on the original sample, but other ranks differ. New-cohort analyses lock only the 10%-tail rule and arithmetic comparator. See the independent literal-list sensitivity.
+2. The original 87/59 split was made after eligibility across all tasks and rules, so target response availability influenced both sides of the split. Target ICC was not used for selecting the winner, but target-informed sample inclusion existed. A target-independent 89/60 split with fixed-rule target eligibility is a transparent reanalysis, not a previously planned Phase 1 analysis.
+3. The original 2,000-repetition conditional bootstrap lower endpoint was barely above zero. With 50,000 resamples at two seeds it fell slightly below zero; the target-independent comparison also has an interval spanning zero. Positive point estimates never imply a universally superior scoring method.

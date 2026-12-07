@@ -1,0 +1,84 @@
+{
+  "scenarios": [
+    {
+      "bootstrap_per_study": 250,
+      "fraction_cover_truth": 0.945,
+      "fraction_entirely_above_zero": 0.09,
+      "mc_se_above_zero": 0.02023610634484806,
+      "mc_se_cover": 0.016120638945153514,
+      "median_delta": 0.06824967717460086,
+      "median_interval_halfwidth": 0.20862275836748687,
+      "n": 60,
+      "n_studies": 200,
+      "residual_correlation": 0.5,
+      "truth_delta": 0.08
+    },
+    {
+      "bootstrap_per_study": 250,
+      "fraction_cover_truth": 0.89,
+      "fraction_entirely_above_zero": 0.395,
+      "mc_se_above_zero": 0.03456696399743547,
+      "mc_se_cover": 0.022124646889837583,
+      "median_delta": 0.08528414141572552,
+      "median_interval_halfwidth": 0.10393972201835766,
+      "n": 60,
+      "n_studies": 200,
+      "residual_correlation": 0.9,
+      "truth_delta": 0.08
+    },
+    {
+      "bootstrap_per_study": 250,
+      "fraction_cover_truth": 0.92,
+      "fraction_entirely_above_zero": 0.21,
+      "mc_se_above_zero": 0.028801041647829335,
+      "mc_se_cover": 0.019183326093250873,
+      "median_delta": 0.0816724104446892,
+      "median_interval_halfwidth": 0.14582585326016265,
+      "n": 120,
+      "n_studies": 200,
+      "residual_correlation": 0.5,
+      "truth_delta": 0.08
+    },
+    {
+      "bootstrap_per_study": 250,
+      "fraction_cover_truth": 0.935,
+      "fraction_entirely_above_zero": 0.59,
+      "mc_se_above_zero": 0.0347778665245584,
+      "mc_se_cover": 0.01743201078476031,
+      "median_delta": 0.08296769663170683,
+      "median_interval_halfwidth": 0.07427801016061454,
+      "n": 120,
+      "n_studies": 200,
+      "residual_correlation": 0.9,
+      "truth_delta": 0.08
+    },
+    {
+      "bootstrap_per_study": 250,
+      "fraction_cover_truth": 0.93,
+      "fraction_entirely_above_zero": 0.4,
+      "mc_se_above_zero": 0.034641016151377546,
+      "mc_se_cover": 0.01804161855266871,
+      "median_delta": 0.08704678237914437,
+      "median_interval_halfwidth": 0.10454957600142441,
+      "n": 240,
+      "n_studies": 200,
+      "residual_correlation": 0.5,
+      "truth_delta": 0.08
+    },
+    {
+      "bootstrap_per_study": 250,
+      "fraction_cover_truth": 0.94,
+      "fraction_entirely_above_zero": 0.86,
+      "mc_se_above_zero": 0.024535688292770596,
+      "mc_se_cover": 0.01679285562374667,
+      "median_delta": 0.07944059732938902,
+      "median_interval_halfwidth": 0.05280107396676076,
+      "n": 240,
+      "n_studies": 200,
+      "residual_correlation": 0.9,
+      "truth_delta": 0.08
+    }
+  ],
+  "seed": 744037,
+  "synthetic": true
+}

@@ -1,0 +1,13 @@
+# Final-preparation security and dependency review
+
+Checked 2026-12-07. Gitleaks 8.30.1 was downloaded from the official release, its Windows archive matched the published SHA-256 checksum, and the git-history scan across all fetched refs reported zero findings for both repositories. This is a default-rule scan, not proof that no credentials or private information exist. The earlier extractable-document review identified email/local-path indicators in the historical private archive; that archive remains private. The prior candidate scan and allowlist exclude raw trials, participant manifests, private correspondence and historical binaries.
+
+All 17 installed distributions in the isolated Python 3.12 environment were queried in OSV; no known advisory IDs were returned at the check time. Dependency consistency checking succeeded. [Dependency inventory](dependency-inventory.json) includes installed versions and available package license metadata, not a legal license compatibility opinion. OSV coverage and metadata may be incomplete, and vulnerability status changes. No global installation was changed.
+
+CI uses least-privilege read access, checkout credential persistence disabled, pinned v6 action commits (Node 24) and fixed dependency versions. The official [checkout](https://github.com/actions/checkout) and [setup-python](https://github.com/actions/setup-python) release notes describe the Node 24 change. Historical raw data are not used in CI. Do not expose private logs, credentials or identity metadata by changing the original repository visibility.
+
+The earlier source and release-review repositories remain private. A fresh public snapshot uses an independent root commit with GitHub noreply metadata and does not inherit their PRs, logs or Git objects. This limited visibility decision does not establish source-rights clearance, license activation, journal publication or ethics approval.
+
+Seven completed historical candidate CI runs were downloaded and scanned with Gitleaks default rules; zero findings were reported, all downloads succeeded, and the Actions artifacts API reported zero artifacts. Logs and scanner reports are retained locally, not committed. New CI runs must still be inspected before public visibility changes.
+
+Public snapshot preparation additionally checks the full selected tracked files, structured aggregate outputs and new Git commit metadata. The new history contains no personal commit e-mail addresses. Any fresh CI logs are checked before changing visibility. The seven earlier CI log runs described above belong to the private review candidate and are not transferred.

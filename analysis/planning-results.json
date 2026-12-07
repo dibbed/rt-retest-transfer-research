@@ -1,0 +1,66 @@
+{
+  "scope": "synthetic planning only",
+  "seed": 8008,
+  "repetitions": 80,
+  "bootstrap_draws": 250,
+  "numpy_version": "2.3.5",
+  "execution": "Independent local execution of the same simulation logic and two-wave ICC formula; no raw data.",
+  "results": [
+    {
+      "n": 60,
+      "error_correlation": 0.5,
+      "median_estimate": 0.08662576237378111,
+      "median_half_width": 0.2978519467576062,
+      "coverage_fraction": 0.95
+    },
+    {
+      "n": 60,
+      "error_correlation": 0.9,
+      "median_estimate": 0.11352035508813929,
+      "median_half_width": 0.15198692763138483,
+      "coverage_fraction": 0.9125
+    },
+    {
+      "n": 120,
+      "error_correlation": 0.5,
+      "median_estimate": 0.12170068072833012,
+      "median_half_width": 0.2093528907738132,
+      "coverage_fraction": 0.95
+    },
+    {
+      "n": 120,
+      "error_correlation": 0.9,
+      "median_estimate": 0.08081288386419289,
+      "median_half_width": 0.11131829677284075,
+      "coverage_fraction": 0.9375
+    },
+    {
+      "n": 240,
+      "error_correlation": 0.5,
+      "median_estimate": 0.10894636934713553,
+      "median_half_width": 0.15282721198147053,
+      "coverage_fraction": 0.9375
+    },
+    {
+      "n": 240,
+      "error_correlation": 0.9,
+      "median_estimate": 0.09253373409458401,
+      "median_half_width": 0.07558173733414118,
+      "coverage_fraction": 0.95
+    },
+    {
+      "n": 400,
+      "error_correlation": 0.5,
+      "median_estimate": 0.10429577685155139,
+      "median_half_width": 0.11816111811030446,
+      "coverage_fraction": 0.9625
+    },
+    {
+      "n": 400,
+      "error_correlation": 0.9,
+      "median_estimate": 0.10301093205063311,
+      "median_half_width": 0.057821693576694186,
+      "coverage_fraction": 0.95
+    }
+  ]
+}

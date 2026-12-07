@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-04",
+  "service": "OSV querybatch",
+  "scope": "17 declared pinned versions, not a guarantee of absence of vulnerabilities",
+  "result": {
+    "status": "completed",
+    "packages": [
+      {
+        "name": "numpy",
+        "version": "2.3.5",
+        "advisories": []
+      },
+      {
+        "name": "pandas",
+        "version": "2.2.3",
+        "advisories": []
+      },
+      {
+        "name": "scipy",
+        "version": "1.17.0",
+        "advisories": []
+      },
+      {
+        "name": "matplotlib",
+        "version": "3.10.8",
+        "advisories": []
+      },
+      {
+        "name": "openpyxl",
+        "version": "3.1.5",
+        "advisories": []
+      },
+      {
+        "name": "et-xmlfile",
+        "version": "2.0.0",
+        "advisories": []
+      },
+      {
+        "name": "contourpy",
+        "version": "1.4.0",
+        "advisories": []
+      },
+      {
+        "name": "cycler",
+        "version": "0.12.1",
+        "advisories": []
+      },
+      {
+        "name": "fonttools",
+        "version": "4.69.1",
+        "advisories": []
+      },
+      {
+        "name": "kiwisolver",
+        "version": "1.5.1",
+        "advisories": []
+      },
+      {
+        "name": "packaging",
+        "version": "26.4",
+        "advisories": []
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0",
+        "advisories": []
+      },
+      {
+        "name": "pyparsing",
+        "version": "3.3.3",
+        "advisories": []
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0",
+        "advisories": []
+      },
+      {
+        "name": "pytz",
+        "version": "2026.6",
+        "advisories": []
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6",
+        "advisories": []
+      },
+      {
+        "name": "ruff",
+        "version": "0.11.13",
+        "advisories": []
+      }
+    ]
+  }
+}

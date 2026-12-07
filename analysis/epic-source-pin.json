@@ -1,0 +1,13 @@
+{
+  "source": "https://osf.io/jk9nb/",
+  "session_mapping_sha256": "a59d5b422baa3273128d79b63b9acc660e8de3786075fdfa321bea7cefa3b1a8",
+  "manifest_projection_sha256": "742491279b1daad7904d77ce57f00246fa52b124fc86ef2e1d4d7b34b72d62ea",
+  "file_count": 72,
+  "projection_fields": [
+    "path",
+    "source_run",
+    "url",
+    "size",
+    "sha256"
+  ]
+}

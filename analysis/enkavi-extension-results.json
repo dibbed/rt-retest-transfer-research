@@ -1,0 +1,180 @@
+{
+  "scope": "exploratory; matched people; no individual export",
+  "source_people": 60,
+  "matched_n": 60,
+  "paired": {
+    "n": 60,
+    "flanker_ref": 0.39741025284832,
+    "flanker_trim": 0.4769345676433258,
+    "stroop_ref": 0.5016499523056048,
+    "stroop_trim": 0.4837593143791378,
+    "flanker_delta": 0.07952431479500582,
+    "stroop_delta": -0.017890637926467057,
+    "interaction": 0.09741495272147288,
+    "ci95": [
+      0.0006179452166829258,
+      0.2072975156712172
+    ],
+    "finite_replicates": 10000
+  },
+  "tasks": {
+    "flanker": {
+      "rank_correlation_by_wave": [
+        0.9314809669352601,
+        0.9742150597388166
+      ],
+      "tail_icc": -0.03341634022471371,
+      "tail_sd_ms_by_wave": [
+        11.334299729915152,
+        8.84820039086055
+      ],
+      "hierarchical_arithmetic": {
+        "person_variance_ms2": 676.5883648921581,
+        "session_variance_ms2": 0.000200823272278945,
+        "latent_stability": 0.9999997031825802,
+        "near_boundary": true,
+        "converged_starts": 3
+      }
+    },
+    "stroop": {
+      "rank_correlation_by_wave": [
+        0.988107807724368,
+        0.9809391497638236
+      ],
+      "tail_icc": -0.006293751021823158,
+      "tail_sd_ms_by_wave": [
+        9.659630295922984,
+        9.95211848518944
+      ],
+      "hierarchical_arithmetic": {
+        "person_variance_ms2": 1624.0304749398788,
+        "session_variance_ms2": 178.7491602874265,
+        "latent_stability": 0.9008480255741913,
+        "near_boundary": false,
+        "converged_starts": 3
+      }
+    }
+  },
+  "trial_budget": {
+    "20": {
+      "n": 60,
+      "median": 0.06551371064741557,
+      "range": [
+        -0.012339066701321622,
+        0.1399921220826488
+      ],
+      "repeats": 20
+    },
+    "40": {
+      "n": 40,
+      "median": 0.027726850271294123,
+      "range": [
+        -0.02031029532840556,
+        0.13282296574776964
+      ],
+      "repeats": 20
+    },
+    "80": {
+      "status": "insufficient"
+    }
+  },
+  "minimum_sensitivity": {
+    "10": {
+      "n": 60,
+      "flanker_ref": 0.39741025284832,
+      "flanker_trim": 0.4769345676433258,
+      "stroop_ref": 0.5016499523056048,
+      "stroop_trim": 0.4837593143791378,
+      "flanker_delta": 0.07952431479500582,
+      "stroop_delta": -0.017890637926467057,
+      "interaction": 0.09741495272147288,
+      "ci95": [
+        0.0006179452166829258,
+        0.2072975156712172
+      ],
+      "finite_replicates": 10000
+    },
+    "20": {
+      "n": 60,
+      "flanker_ref": 0.39741025284832,
+      "flanker_trim": 0.4769345676433258,
+      "stroop_ref": 0.5016499523056048,
+      "stroop_trim": 0.4837593143791378,
+      "flanker_delta": 0.07952431479500582,
+      "stroop_delta": -0.017890637926467057,
+      "interaction": 0.09741495272147288,
+      "ci95": [
+        0.0006179452166829258,
+        0.2072975156712172
+      ],
+      "finite_replicates": 10000
+    }
+  },
+  "tail_influence": {
+    "flanker": {
+      "1": {
+        "lower_contribution_ms_q10_q50_q90": [
+          -6.034599101999754,
+          -2.372918783679654,
+          1.8589706082924151
+        ],
+        "upper_contribution_ms_q10_q50_q90": [
+          -11.492372499736394,
+          1.3345908248883092,
+          14.683087121212123
+        ]
+      },
+      "2": {
+        "lower_contribution_ms_q10_q50_q90": [
+          -6.1272716415269635,
+          -2.2652301309539835,
+          2.5652185624659087
+        ],
+        "upper_contribution_ms_q10_q50_q90": [
+          -11.065848649723293,
+          0.3274197251000537,
+          11.05531551498307
+        ]
+      }
+    },
+    "stroop": {
+      "1": {
+        "lower_contribution_ms_q10_q50_q90": [
+          -13.775691814727704,
+          -6.905175559669454,
+          -1.5169556043359151
+        ],
+        "upper_contribution_ms_q10_q50_q90": [
+          -8.323671594895849,
+          3.2402849838663617,
+          15.692644230769229
+        ]
+      },
+      "2": {
+        "lower_contribution_ms_q10_q50_q90": [
+          -11.74494971438028,
+          -6.031312434746145,
+          1.240425312839736
+        ],
+        "upper_contribution_ms_q10_q50_q90": [
+          -9.044453206368102,
+          3.8538622695022458,
+          12.908058964746246
+        ]
+      }
+    }
+  },
+  "lag_diagnostic": {
+    "status": "not provided"
+  },
+  "source": "Enkavi pinned IRW tables; existing holdout",
+  "source_hashes": {
+    "stroop": "b1dffa473850aa7373923c93149de691f55ad9be54425c724a7d3234bc00dd5d",
+    "simon": "a7230a58934fa9a1932920bb1b2021db6dace1a29875dc8d66ec9e5225d442b0",
+    "ant_flanker": "ddfb4e811a884524095fc5b2a577eced4e1e0aa21deb766d941349207be0911c"
+  },
+  "source_key": "id/wave/item/position within task",
+  "raw_source_split_n": 90,
+  "raw_holdout_n": 60,
+  "interpretation": "Retrospective analysis of existing cohort, not independent validation"
+}

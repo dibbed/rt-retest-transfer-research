@@ -1,0 +1,96 @@
+{
+  "flanker": {
+    "audit": {
+      "by_wave": {
+        "1": 47,
+        "2": 47
+      },
+      "common_rule_eligible": 47,
+      "correct_target_finite": 40237,
+      "eligible_trials_by_rule": {
+        "mad35_200_2000": 38852,
+        "mean_150_2500": 40113,
+        "mean_200_1500": 39981,
+        "mean_200_2000": 40042,
+        "mean_250_1200": 39686,
+        "median_200_2000": 40042,
+        "trim10_200_2000": 40042
+      },
+      "exact_duplicate_rows": 0,
+      "missing_rt": 0,
+      "paired": 47,
+      "raw_participants": 47,
+      "raw_trials": 67680
+    },
+    "contrast": {
+      "delta": 0.08664703007276148,
+      "finite_bootstrap_replicates": 2000,
+      "fixed": {
+        "icc_a1": 0.32915179994166577,
+        "mean_change_ms": -10.537545781237995,
+        "mean_wave1_ms": 45.39449847773322,
+        "mean_wave2_ms": 34.85695269649523,
+        "pearson": 0.3643475387111653
+      },
+      "n": 47,
+      "paired_bootstrap_percentile_95": [
+        -0.013532775509851764,
+        0.17811329847980384
+      ],
+      "selected": {
+        "icc_a1": 0.41579883001442725,
+        "mean_change_ms": -8.614658345159306,
+        "mean_wave1_ms": 43.91159938878589,
+        "mean_wave2_ms": 35.296941043626596,
+        "pearson": 0.4512966275719709
+      }
+    }
+  },
+  "stroop": {
+    "audit": {
+      "by_wave": {
+        "1": 47,
+        "2": 47
+      },
+      "common_rule_eligible": 47,
+      "correct_target_finite": 41332,
+      "eligible_trials_by_rule": {
+        "mad35_200_2000": 40183,
+        "mean_150_2500": 41298,
+        "mean_200_1500": 40913,
+        "mean_200_2000": 41240,
+        "mean_250_1200": 39970,
+        "median_200_2000": 41240,
+        "trim10_200_2000": 41240
+      },
+      "exact_duplicate_rows": 0,
+      "missing_rt": 0,
+      "paired": 47,
+      "raw_participants": 47,
+      "raw_trials": 67680
+    },
+    "contrast": {
+      "delta": 0.06000567573918891,
+      "finite_bootstrap_replicates": 2000,
+      "fixed": {
+        "icc_a1": 0.4891822150067754,
+        "mean_change_ms": -14.983885327681655,
+        "mean_wave1_ms": 75.56089909524212,
+        "mean_wave2_ms": 60.577013767560445,
+        "pearson": 0.5481312226603183
+      },
+      "n": 47,
+      "paired_bootstrap_percentile_95": [
+        -0.010204780654508007,
+        0.13609448908643368
+      ],
+      "selected": {
+        "icc_a1": 0.5491878907459643,
+        "mean_change_ms": -17.73684143424572,
+        "mean_wave1_ms": 75.5212967417041,
+        "mean_wave2_ms": 57.78445530745839,
+        "pearson": 0.6443617819608732
+      }
+    }
+  }
+}

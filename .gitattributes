@@ -1,0 +1,3 @@
+# Byte-addressed research artifacts include intentional upstream line endings.
+# Preserve existing bytes on checkout on every platform; new source is written UTF-8/LF.
+* -text

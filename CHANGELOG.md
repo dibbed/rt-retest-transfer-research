@@ -1,0 +1,19 @@
+# Changelog
+
+## 2026-12-07 | public portfolio snapshot
+- Exported a new independent Git history from the curated review candidate; no private history, e-mail, raw data or review materials transferred.
+- Clarified public inspection scope, code-license status and unresolved source/ethics/author issues; excluded internal cover-letter, deposit and license-approval drafts.
+- Preserved every original empirical and synthetic output, protocol, analysis implementation and 88 recorded source fingerprints.
+
+## 2026-12-07 | final preparation (private)
+- Clarified research question in both languages and expanded the manuscript, distinct estimands, negative findings, declarations and limitations.
+- Added conditional journal checklist, unsent cover letter and offline Zenodo metadata draft; no DOI reserved or publication made.
+- Pinned checkout/setup-python v6 to reviewed commits using Node 24, refreshed dependency and history security checks.
+- No empirical result or frozen source artifact changed; author, ethics and license gates remain open.
+
+## 2026-12-05 | IRW permission update
+- Recorded written CC BY 4.0 confirmation for Enkavi v17.0 and added Domingue et al. attribution; private correspondence remains external.
+
+## 2026-12-04 | independent review candidate
+- Curated private snapshot, source byte fingerprints, independent EPIC/Enkavi replay and offline checks.
+- Reconciled bibliographic metadata, screened source rights, proposed scoped but inactive MIT.

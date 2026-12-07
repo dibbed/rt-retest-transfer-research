@@ -1,0 +1,994 @@
+{
+  "btsrw_standard": {
+    "ci95": [
+      -0.072270618879425,
+      0.1880539324341876
+    ],
+    "equal_trial_diagnostic": {
+      "eligible_n": 47,
+      "median_interaction": 0.08534303704283916,
+      "random_thinning_range": [
+        -0.1661417784399798,
+        0.1899047632828516
+      ],
+      "repeats": 25,
+      "trials_per_cell": 20
+    },
+    "finite_replicates": 10000,
+    "flanker": {
+      "mean_components": {
+        "between_subject_ms2": 244.21459175526033,
+        "mean_wave_shift_ms": -6.153794960931439,
+        "residual_ms2": 193.6800800255407,
+        "subject_mean_square": 682.1092635360613,
+        "wave_component_ms2": 14.81374344409172,
+        "wave_difference_sd_ms": 19.681467426263755,
+        "wave_mean_square": 889.9260218978515,
+        "within_wave_person_variances_ms2": [
+          398.4626521366671,
+          477.32669142493506
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 0.9479166666666666,
+        "incongruent": 0.8125
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.6407248252993633,
+          "icc_c1": 0.6471946283351799,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9027520814061055,
+            0.9596438482886218
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.5394522910159323,
+          "icc_c1": 0.557701674610711,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.5334677940071934,
+          "icc_c1": 0.5433922078863164,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9737511563367253,
+            0.9813829787234043
+          ]
+        },
+        "median": {
+          "icc_a1": 0.6426683492531278,
+          "icc_c1": 0.6445757449397126,
+          "same_wave_rank_correlations_vs_mean": [
+            0.8248149861239593,
+            0.8686401480111008
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.620157549466939,
+          "icc_c1": 0.6268888121272533,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9214847363552267,
+            0.9613783533765032
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.6244848649713529,
+          "icc_c1": 0.660403139339182,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9919056429232194,
+            0.991558741905643
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.5959700328884001,
+          "icc_c1": 0.6066223363233041,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9436864014801111,
+            0.9759481961147086
+          ]
+        }
+      },
+      "tail_score_icc_a1": 0.1476692559412489,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 6.6814844584677795,
+          "rt_mean_ms": 371.9679443208938,
+          "rt_median_ms": 365.3594255445,
+          "rt_sd_ms": 71.88063121740754,
+          "trial_count": 182.0,
+          "unbiased_skew": 1.8302286883702183,
+          "upper_spread_95_minus_50_ms": 125.3984451290748
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 8.185247034377536,
+          "rt_mean_ms": 401.96665270352855,
+          "rt_median_ms": 395.05100250249995,
+          "rt_sd_ms": 94.43612526537709,
+          "trial_count": 156.0,
+          "unbiased_skew": 1.493443241785207,
+          "upper_spread_95_minus_50_ms": 164.59023356427497
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 263.8444144220899,
+        "mean_wave_shift_ms": -3.977294393394587,
+        "residual_ms2": 157.03471010203958,
+        "subject_mean_square": 684.7235389462194,
+        "wave_component_ms2": 4.56827130113976,
+        "wave_difference_sd_ms": 17.722003842796084,
+        "wave_mean_square": 371.74346125560834,
+        "within_wave_person_variances_ms2": [
+          363.44163202827605,
+          478.31661701998274
+        ]
+      }
+    },
+    "flanker_delta": 0.0807052584510064,
+    "flanker_ref": 0.5394522910159324,
+    "flanker_trim": 0.6201575494669388,
+    "interaction": 0.06906042182460098,
+    "n": 47,
+    "raw_common_roster_n": 47,
+    "stroop": {
+      "mean_components": {
+        "between_subject_ms2": 762.2846462034669,
+        "mean_wave_shift_ms": -16.759527716497452,
+        "residual_ms2": 851.6974728796879,
+        "subject_mean_square": 2376.2667652866216,
+        "wave_component_ms2": 122.31966181279574,
+        "wave_difference_sd_ms": 41.27220548697847,
+        "wave_mean_square": 6600.7215780810875,
+        "within_wave_person_variances_ms2": [
+          1786.2255324824712,
+          1441.7387056838381
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 0.8932291666666667,
+        "incongruent": 0.8333333333333334
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.47231093917915956,
+          "icc_c1": 0.5029563495306703,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9295790934320073,
+            0.9629972247918593
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.43902773964219516,
+          "icc_c1": 0.47230055227408185,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.3691391394742888,
+          "icc_c1": 0.3891745862229513,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9495837187789085,
+            0.9700508788159112
+          ]
+        },
+        "median": {
+          "icc_a1": 0.4393536946920252,
+          "icc_c1": 0.4748900479066298,
+          "same_wave_rank_correlations_vs_mean": [
+            0.8694495837187789,
+            0.8750000000000001
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.4506725762686005,
+          "icc_c1": 0.48481616490905777,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9544403330249769,
+            0.969472710453284
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.4656160794979018,
+          "icc_c1": 0.5571008078876116,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9956059204440334,
+            0.9899398704902869
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.4292662174571569,
+          "icc_c1": 0.4615752534773609,
+          "same_wave_rank_correlations_vs_mean": [
+            0.977104532839963,
+            0.9782608695652174
+          ]
+        }
+      },
+      "tail_score_icc_a1": 0.21567637359067393,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 20.631682995525757,
+          "rt_mean_ms": 536.4898697495641,
+          "rt_median_ms": 506.58845901525,
+          "rt_sd_ms": 156.57121910500047,
+          "trial_count": 171.5,
+          "unbiased_skew": 1.7257804268733794,
+          "upper_spread_95_minus_50_ms": 319.3043947223996
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 26.361587309604417,
+          "rt_mean_ms": 603.0311659712385,
+          "rt_median_ms": 542.567610741,
+          "rt_sd_ms": 201.7437056745569,
+          "trial_count": 160.0,
+          "unbiased_skew": 1.4429017456604607,
+          "upper_spread_95_minus_50_ms": 420.7830667489999
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 707.6163864526416,
+        "mean_wave_shift_ms": -15.910797635203053,
+        "residual_ms2": 751.9397044326057,
+        "subject_mean_square": 2167.1724773378887,
+        "wave_component_ms2": 110.57802357860419,
+        "wave_difference_sd_ms": 38.7798840749326,
+        "wave_mean_square": 5949.106812627003,
+        "within_wave_person_variances_ms2": [
+          1672.788716145799,
+          1246.323465624695
+        ]
+      }
+    },
+    "stroop_delta": 0.01164483662640542,
+    "stroop_ref": 0.4390277396421951,
+    "stroop_trim": 0.4506725762686005
+  },
+  "enkavi_holdout": {
+    "ci95": [
+      0.0006179452166823741,
+      0.20729751567121948
+    ],
+    "equal_trial_diagnostic": {
+      "eligible_n": 60,
+      "median_interaction": 0.06755934649043001,
+      "random_thinning_range": [
+        -0.010322286377385692,
+        0.20376004930977712
+      ],
+      "repeats": 25,
+      "trials_per_cell": 20
+    },
+    "finite_replicates": 10000,
+    "flanker": {
+      "mean_components": {
+        "between_subject_ms2": 735.0305640564346,
+        "mean_wave_shift_ms": -14.527598880798834,
+        "residual_ms2": 1026.096565011773,
+        "subject_mean_square": 2496.1576931246423,
+        "wave_component_ms2": 88.42395520383087,
+        "wave_difference_sd_ms": 45.30113828617936,
+        "wave_mean_square": 6331.533877241625,
+        "within_wave_person_variances_ms2": [
+          2201.1438365281165,
+          1321.1104216082986
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 1.0,
+        "incongruent": 0.9583333333333334
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.4977815072875856,
+          "icc_c1": 0.5202279432342679,
+          "same_wave_rank_correlations_vs_mean": [
+            0.8923034176160045,
+            0.9592664629063632
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.3974102528483196,
+          "icc_c1": 0.4173637166360221,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.47243623655298544,
+          "icc_c1": 0.4894918588653066,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9651569880522368,
+            0.9723256460127814
+          ]
+        },
+        "median": {
+          "icc_a1": 0.5121537362954744,
+          "icc_c1": 0.5356968151907141,
+          "same_wave_rank_correlations_vs_mean": [
+            0.8073300178170092,
+            0.8721952853624022
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.4769345676433262,
+          "icc_c1": 0.4968180795585483,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9314809669352601,
+            0.9742150597388166
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.45880318313644586,
+          "icc_c1": 0.5163696726180459,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9940539038621841,
+            0.9781606001667131
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.4346316192199346,
+          "icc_c1": 0.45403582141574367,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9721033620450127,
+            0.9744929146985275
+          ]
+        }
+      },
+      "tail_score_icc_a1": -0.033416340224713514,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 7.314240083905327,
+          "rt_mean_ms": 626.0479166666667,
+          "rt_median_ms": 607.0,
+          "rt_sd_ms": 108.93882117307443,
+          "trial_count": 48.0,
+          "unbiased_skew": 0.7513350657090716,
+          "upper_spread_95_minus_50_ms": 179.00000000000006
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 5.45975150386202,
+          "rt_mean_ms": 682.9657004830917,
+          "rt_median_ms": 664.75,
+          "rt_sd_ms": 113.5784313830425,
+          "trial_count": 46.0,
+          "unbiased_skew": 0.5892382558540011,
+          "upper_spread_95_minus_50_ms": 188.74999999999986
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 853.448896753497,
+        "mean_wave_shift_ms": -13.116635814742395,
+        "residual_ms2": 864.3808921942725,
+        "subject_mean_square": 2571.2786857012666,
+        "wave_component_ms2": 71.61671934505355,
+        "wave_difference_sd_ms": 41.57838121414234,
+        "wave_mean_square": 5161.384052897486,
+        "within_wave_person_variances_ms2": [
+          2139.946051956996,
+          1295.7135259385434
+        ]
+      }
+    },
+    "flanker_delta": 0.0795243147950066,
+    "flanker_ref": 0.3974102528483195,
+    "flanker_trim": 0.4769345676433261,
+    "interaction": 0.0974149527214741,
+    "n": 60,
+    "raw_common_roster_n": 60,
+    "stroop": {
+      "mean_components": {
+        "between_subject_ms2": 1552.7823997601704,
+        "mean_wave_shift_ms": -6.363626721879058,
+        "residual_ms2": 1548.1222027603662,
+        "subject_mean_square": 4653.687002280707,
+        "wave_component_ms2": -5.554164184966169,
+        "wave_difference_sd_ms": 55.643907173389,
+        "wave_mean_square": 1214.872351662396,
+        "within_wave_person_variances_ms2": [
+          3941.2048413945986,
+          2260.604363646475
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 0.9791666666666666,
+        "incongruent": 0.9583333333333334
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.48885224962104895,
+          "icc_c1": 0.48732379389601677,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9816060016671301,
+            0.9696026674076135
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.5016499523056044,
+          "icc_c1": 0.5007514254059956,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.44004650668090467,
+          "icc_c1": 0.4361985890413788,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9650458460683524,
+            0.943651014170603
+          ]
+        },
+        "median": {
+          "icc_a1": 0.4395961961195384,
+          "icc_c1": 0.43851601794453204,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9171969216355761,
+            0.8962738618036638
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.48375931437913705,
+          "icc_c1": 0.48426458255621896,
+          "same_wave_rank_correlations_vs_mean": [
+            0.988107807724368,
+            0.9809391497638236
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.45970683483808233,
+          "icc_c1": 0.4612707486857379,
+          "same_wave_rank_correlations_vs_mean": [
+            0.992164490136149,
+            0.9768824673520425
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.4942132934855532,
+          "icc_c1": 0.49496146851436296,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9901639344262297,
+            0.9909419283134208
+          ]
+        }
+      },
+      "tail_score_icc_a1": -0.006293751021819006,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 11.333185545385206,
+          "rt_mean_ms": 659.7996453900709,
+          "rt_median_ms": 630.25,
+          "rt_sd_ms": 143.7400224209672,
+          "trial_count": 47.0,
+          "unbiased_skew": 0.9704556949236823,
+          "upper_spread_95_minus_50_ms": 269.19999999999993
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 8.401952214452225,
+          "rt_mean_ms": 764.3727355072463,
+          "rt_median_ms": 742.0,
+          "rt_sd_ms": 173.68838756640736,
+          "trial_count": 46.0,
+          "unbiased_skew": 0.5492389540963984,
+          "upper_spread_95_minus_50_ms": 299.34999999999985
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 1703.798235015084,
+        "mean_wave_shift_ms": -8.236115321012917,
+        "residual_ms2": 1814.5227332900645,
+        "subject_mean_square": 5222.119203320232,
+        "wave_component_ms2": 3.6747522356774427,
+        "wave_difference_sd_ms": 60.241559297383134,
+        "wave_mean_square": 2035.007867430711,
+        "within_wave_person_variances_ms2": [
+          4301.136230720742,
+          2735.5057058895563
+        ]
+      }
+    },
+    "stroop_delta": -0.0178906379264675,
+    "stroop_ref": 0.5016499523056044,
+    "stroop_trim": 0.4837593143791369
+  },
+  "hedge1": {
+    "ci95": [
+      -0.10024164538772909,
+      0.13766083151143044
+    ],
+    "equal_trial_diagnostic": {
+      "eligible_n": 47,
+      "median_interaction": -0.03597191995699853,
+      "random_thinning_range": [
+        -0.2369559336821226,
+        0.2660623249256649
+      ],
+      "repeats": 25,
+      "trials_per_cell": 20
+    },
+    "finite_replicates": 10000,
+    "flanker": {
+      "mean_components": {
+        "between_subject_ms2": 169.5908070375888,
+        "mean_wave_shift_ms": -10.53754578123801,
+        "residual_ms2": 296.43217377590923,
+        "subject_mean_square": 635.6137878510868,
+        "wave_component_ms2": 49.212868018696476,
+        "wave_difference_sd_ms": 24.348805875274834,
+        "wave_mean_square": 2609.4369706546436,
+        "within_wave_person_variances_ms2": [
+          488.83338873459945,
+          443.21257289239657
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 0.95625,
+        "incongruent": 0.8666666666666667
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.4209556229667003,
+          "icc_c1": 0.4585602337209944,
+          "same_wave_rank_correlations_vs_mean": [
+            0.8545328399629973,
+            0.867823070251518
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.32915179994166577,
+          "icc_c1": 0.36391082418628395,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.38365402881755417,
+          "icc_c1": 0.4213515507235355,
+          "same_wave_rank_correlations_vs_mean": [
+            0.962881591119334,
+            0.9419485400404741
+          ]
+        },
+        "median": {
+          "icc_a1": 0.3953818493242467,
+          "icc_c1": 0.4152954877594327,
+          "same_wave_rank_correlations_vs_mean": [
+            0.7628353376503239,
+            0.7316988563174919
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.41579883001442725,
+          "icc_c1": 0.45103940228651107,
+          "same_wave_rank_correlations_vs_mean": [
+            0.8748843663274746,
+            0.8968488002312809
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.38192705414736,
+          "icc_c1": 0.4990280748315996,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9949121184088807,
+            0.9922520959814976
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.3708929116164239,
+          "icc_c1": 0.3971536445582316,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9229879740980573,
+            0.9410234171725933
+          ]
+        }
+      },
+      "tail_score_icc_a1": 0.3336106537147076,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 8.65595498158675,
+          "rt_mean_ms": 416.1300625093297,
+          "rt_median_ms": 404.5375,
+          "rt_sd_ms": 87.50054647653593,
+          "trial_count": 229.0,
+          "unbiased_skew": 2.2608442928392125,
+          "upper_spread_95_minus_50_ms": 149.21599999999995
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 10.426528987380834,
+          "rt_mean_ms": 457.53304260651623,
+          "rt_median_ms": 441.2475,
+          "rt_sd_ms": 110.80210415826812,
+          "trial_count": 207.5,
+          "unbiased_skew": 1.8149247098355032,
+          "upper_spread_95_minus_50_ms": 191.52924999999993
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 173.55247738540518,
+        "mean_wave_shift_ms": -8.614658345159313,
+        "residual_ms2": 211.2309284669298,
+        "subject_mean_square": 558.3358832377402,
+        "wave_component_ms2": 32.611894128147036,
+        "wave_difference_sd_ms": 20.553876931952754,
+        "wave_mean_square": 1743.9899524898403,
+        "within_wave_person_variances_ms2": [
+          397.7729893109693,
+          371.7938223937007
+        ]
+      }
+    },
+    "flanker_delta": 0.08664703007276159,
+    "flanker_ref": 0.32915179994166577,
+    "flanker_trim": 0.41579883001442736,
+    "interaction": 0.026641354333572675,
+    "n": 47,
+    "raw_common_roster_n": 47,
+    "stroop": {
+      "mean_components": {
+        "between_subject_ms2": 516.2352324624447,
+        "mean_wave_shift_ms": -14.983885327681662,
+        "residual_ms2": 436.0873488284633,
+        "subject_mean_square": 1468.5578137533528,
+        "wave_component_ms2": 102.97995552616408,
+        "wave_difference_sd_ms": 29.532603976908753,
+        "wave_mean_square": 5276.145258558175,
+        "within_wave_person_variances_ms2": [
+          1093.4361103037095,
+          811.2090522781068
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 0.9333333333333333,
+        "incongruent": 0.9125
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.5745495741174184,
+          "icc_c1": 0.6444716076558957,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9126965772432933,
+            0.9407955596669751
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.4891822150067754,
+          "icc_c1": 0.5420802179894432,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.5395286457998419,
+          "icc_c1": 0.5710950850943859,
+          "same_wave_rank_correlations_vs_mean": [
+            0.94472710453284,
+            0.9649629972247921
+          ]
+        },
+        "median": {
+          "icc_a1": 0.5428768659313086,
+          "icc_c1": 0.6057846002945511,
+          "same_wave_rank_correlations_vs_mean": [
+            0.733926919518964,
+            0.7486123959296948
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.5491878907459643,
+          "icc_c1": 0.6258966702021982,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9359389454209066,
+            0.9525901942645699
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.3263217208510823,
+          "icc_c1": 0.4659290722879239,
+          "same_wave_rank_correlations_vs_mean": [
+            0.995259019426457,
+            0.9909805735430157
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.5431640901450165,
+          "icc_c1": 0.59956041508553,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9814986123959297,
+            0.9769888991674376
+          ]
+        }
+      },
+      "tail_score_icc_a1": 0.2717057090251395,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 22.52866461939246,
+          "rt_mean_ms": 613.7659037598149,
+          "rt_median_ms": 576.7650000000001,
+          "rt_sd_ms": 187.63973044059185,
+          "trial_count": 224.0,
+          "unbiased_skew": 1.6762659709362722,
+          "upper_spread_95_minus_50_ms": 373.44749999999965
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 25.732669278033747,
+          "rt_mean_ms": 689.5791886151231,
+          "rt_median_ms": 645.0625,
+          "rt_sd_ms": 228.05573982331907,
+          "trial_count": 218.0,
+          "unbiased_skew": 1.2873907594434995,
+          "upper_spread_95_minus_50_ms": 449.9425000000001
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 666.8555667030962,
+        "mean_wave_shift_ms": -17.73684143424572,
+        "residual_ms2": 398.58478224086883,
+        "subject_mean_square": 1732.2959156470613,
+        "wave_component_ms2": 148.81724475006726,
+        "wave_difference_sd_ms": 28.23419140832154,
+        "wave_mean_square": 7392.99528549403,
+        "within_wave_person_variances_ms2": [
+          1318.6739803331348,
+          812.2067175547951
+        ]
+      }
+    },
+    "stroop_delta": 0.06000567573918891,
+    "stroop_ref": 0.4891822150067756,
+    "stroop_trim": 0.5491878907459645
+  },
+  "hedge2": {
+    "ci95": [
+      -0.027828427537535345,
+      0.22759999651168178
+    ],
+    "equal_trial_diagnostic": {
+      "eligible_n": 60,
+      "median_interaction": 0.0999381726017485,
+      "random_thinning_range": [
+        -0.14997799026530195,
+        0.28259316509197185
+      ],
+      "repeats": 25,
+      "trials_per_cell": 20
+    },
+    "finite_replicates": 10000,
+    "flanker": {
+      "mean_components": {
+        "between_subject_ms2": 333.13367291336,
+        "mean_wave_shift_ms": -7.450538731644507,
+        "residual_ms2": 269.70426759445627,
+        "subject_mean_square": 935.9716134211762,
+        "wave_component_ms2": 23.260192569293192,
+        "wave_difference_sd_ms": 23.225170294077774,
+        "wave_mean_square": 1665.315821752048,
+        "within_wave_person_variances_ms2": [
+          564.9956889700725,
+          640.68019204556
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 0.9666666666666667,
+        "incongruent": 0.86875
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.622210748911335,
+          "icc_c1": 0.6415408812860185,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9213670464017785,
+            0.9141983884412339
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.5320790069698731,
+          "icc_c1": 0.5526090024007714,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.5268960208686695,
+          "icc_c1": 0.5386347650294581,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9731592108919146,
+            0.9694359544317868
+          ]
+        },
+        "median": {
+          "icc_a1": 0.5053947758603423,
+          "icc_c1": 0.5387450648055088,
+          "same_wave_rank_correlations_vs_mean": [
+            0.8679040821378173,
+            0.754546591927619
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.6374836571522474,
+          "icc_c1": 0.6547974402003544,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9260905807168658,
+            0.9568769102528482
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.5139909453984292,
+          "icc_c1": 0.5479241270646966,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9738260627952212,
+            0.9642678521811617
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.647495662822502,
+          "icc_c1": 0.6616650478395428,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9351486524034457,
+            0.9748819116421229
+          ]
+        }
+      },
+      "tail_score_icc_a1": -0.20226425818080157,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 10.26875960061449,
+          "rt_mean_ms": 422.0670430672269,
+          "rt_median_ms": 410.2075,
+          "rt_sd_ms": 91.9113806455774,
+          "trial_count": 231.5,
+          "unbiased_skew": 2.7483350195193195,
+          "upper_spread_95_minus_50_ms": 147.77674999999996
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 14.012432273737607,
+          "rt_mean_ms": 470.5493311653117,
+          "rt_median_ms": 450.17,
+          "rt_sd_ms": 119.41609250103998,
+          "trial_count": 208.0,
+          "unbiased_skew": 2.150301600643296,
+          "upper_spread_95_minus_50_ms": 201.41125
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 394.417576122268,
+        "mean_wave_shift_ms": -6.296845399394684,
+        "residual_ms2": 207.9329400947542,
+        "subject_mean_square": 996.7680923392901,
+        "wave_component_ms2": 16.35958199035976,
+        "wave_difference_sd_ms": 20.39278990696242,
+        "wave_mean_square": 1189.50785951634,
+        "within_wave_person_variances_ms2": [
+          568.253529023286,
+          636.4475034107584
+        ]
+      }
+    },
+    "flanker_delta": 0.10540465018237433,
+    "flanker_ref": 0.532079006969873,
+    "flanker_trim": 0.6374836571522473,
+    "interaction": 0.09107152888756742,
+    "n": 60,
+    "raw_common_roster_n": 60,
+    "stroop": {
+      "mean_components": {
+        "between_subject_ms2": 1178.1471935638856,
+        "mean_wave_shift_ms": -23.364893443388034,
+        "residual_ms2": 653.875446681285,
+        "subject_mean_square": 3010.169833809056,
+        "wave_component_ms2": 262.0611986990838,
+        "wave_difference_sd_ms": 36.16283856893109,
+        "wave_mean_square": 16377.547368626312,
+        "within_wave_person_variances_ms2": [
+          2114.0245801353212,
+          1550.0207003550195
+        ]
+      },
+      "median_cell_accuracy": {
+        "congruent": 0.9395833333333333,
+        "incongruent": 0.9166666666666666
+      },
+      "rivals": {
+        "huber": {
+          "icc_a1": 0.5966129306352846,
+          "icc_c1": 0.6759713077850045,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9690469574881914,
+            0.9593220338983053
+          ]
+        },
+        "mean_200_2000": {
+          "icc_a1": 0.5626074618664052,
+          "icc_c1": 0.6430854988812912,
+          "same_wave_rank_correlations_vs_mean": [
+            1.0,
+            1.0
+          ]
+        },
+        "mean_log_rt": {
+          "icc_a1": 0.5163542359681084,
+          "icc_c1": 0.5748488880126974,
+          "same_wave_rank_correlations_vs_mean": [
+            0.980828007779939,
+            0.9772158933036956
+          ]
+        },
+        "median": {
+          "icc_a1": 0.4605704129830478,
+          "icc_c1": 0.5260540944914166,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9192553487079744,
+            0.8392331203111977
+          ]
+        },
+        "trim10_200_2000": {
+          "icc_a1": 0.576940583161212,
+          "icc_c1": 0.6612723973453964,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9794387329813837,
+            0.9672131147540984
+          ]
+        },
+        "wave_local_eb": {
+          "icc_a1": 0.5013960410973459,
+          "icc_c1": 0.6443230873678606,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9908863573214785,
+            0.9903862183939984
+          ]
+        },
+        "winsor10": {
+          "icc_a1": 0.5612456767500292,
+          "icc_c1": 0.6395401955397512,
+          "same_wave_rank_correlations_vs_mean": [
+            0.9906085023617675,
+            0.9766046123923314
+          ]
+        }
+      },
+      "tail_score_icc_a1": 0.245959001837752,
+      "trial_distribution_cells": {
+        "congruent": {
+          "mean_minus_trim_ms": 19.297397434359763,
+          "rt_mean_ms": 614.8236708642225,
+          "rt_median_ms": 579.2850000000001,
+          "rt_sd_ms": 177.1581462916143,
+          "trial_count": 225.0,
+          "unbiased_skew": 1.580103587213216,
+          "upper_spread_95_minus_50_ms": 341.64224999999976
+        },
+        "incongruent": {
+          "mean_minus_trim_ms": 22.670686725602295,
+          "rt_mean_ms": 695.1242975022301,
+          "rt_median_ms": 650.0825,
+          "rt_sd_ms": 215.1734448862888,
+          "trial_count": 219.0,
+          "unbiased_skew": 1.1810946559172448,
+          "upper_spread_95_minus_50_ms": 426.14374999999984
+        }
+      },
+      "trim_components": {
+        "between_subject_ms2": 1188.6234616698348,
+        "mean_wave_shift_ms": -23.361781831605605,
+        "residual_ms2": 608.855862193417,
+        "subject_mean_square": 2986.1027855330867,
+        "wave_component_ms2": 262.7388274705453,
+        "wave_difference_sd_ms": 34.89572644876208,
+        "wave_mean_square": 16373.185510426134,
+        "within_wave_person_variances_ms2": [
+          2047.641524641291,
+          1547.3171230852129
+        ]
+      }
+    },
+    "stroop_delta": 0.014333121294806905,
+    "stroop_ref": 0.5626074618664051,
+    "stroop_trim": 0.576940583161212
+  }
+}

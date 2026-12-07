@@ -1,0 +1,2 @@
+# Separately frozen post-core synthetic sensitivity
+After examining the core scenarios, add a mechanism boundary: no extreme contamination in a nearly normal distribution, the same near-normal error plus 1% spike contamination, and stronger ex-Gaussian skew with no spikes. This is post-core exploratory and does not change the original design or findings. Use parent protocol model, trimming, sample eligibility, score metrics and 500 replicates per scenario. For this separately seeded design, set numerical entropy 748271 and spawn streams ordered by the design file.

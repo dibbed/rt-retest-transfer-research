@@ -1,0 +1,147 @@
+{
+  "status": "completed",
+  "checked_at_utc": "2026-12-06T22:43:32.904714+00:00",
+  "service": "OSV querybatch",
+  "scope": "all distributions in isolated candidate environment; advisory and metadata screen, not proof of security or license compatibility",
+  "packages": [
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "advisories": [],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.10.8",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "advisories": [],
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "pandas",
+      "version": "2.2.3",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "advisories": [],
+      "license_expression": "MIT-CMU",
+      "license_classifiers": []
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "advisories": [],
+      "license_expression": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "advisories": [],
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "ruff",
+      "version": "0.11.13",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.0",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "advisories": [],
+      "license_expression": null,
+      "license_classifiers": []
+    }
+  ]
+}

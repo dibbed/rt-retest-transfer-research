@@ -1,0 +1,4 @@
+scenario,n,trials,tau,p,sigma_between,sigma_within,rho,practice
+near_normal_clean,60,50,0.001,0,0.050,0.025,0.25,-0.020
+near_normal_rare_spikes,60,50,0.001,0.01,0.050,0.025,0.25,-0.020
+strong_skew_clean,60,50,0.150,0,0.050,0.025,0.25,-0.020

@@ -1,0 +1,63 @@
+{
+  "matched_n": 9,
+  "within_person_repeat_variation": {
+    "flanker": {
+      "median_arithmetic_rms_ms": 6.802890116573694,
+      "median_trimmed_rms_ms": 9.089936285302109,
+      "median_paired_trim_minus_mean_rms_ms": 2.2870461687284145,
+      "people_with_lower_trim_rms": 3
+    },
+    "stroop": {
+      "median_arithmetic_rms_ms": 16.302962350504142,
+      "median_trimmed_rms_ms": 23.304713868828813,
+      "median_paired_trim_minus_mean_rms_ms": 4.362928004249895,
+      "people_with_lower_trim_rms": 3
+    }
+  },
+  "paired_interaction": {
+    "ordinals_2_3": {
+      "n": 9,
+      "flanker_ref": 0.8995485037648248,
+      "flanker_trim": 0.9096573416012754,
+      "stroop_ref": 0.8662076158524233,
+      "stroop_trim": 0.7574377853171202,
+      "flanker_delta": 0.010108837836450668,
+      "stroop_delta": -0.10876983053530309,
+      "interaction": 0.11887866837175376,
+      "ci95": [
+        0.005014163229926705,
+        0.35100407787625604
+      ],
+      "finite_replicates": 10000
+    },
+    "ordinals_4_5": {
+      "n": 9,
+      "flanker_ref": 0.9373922870243303,
+      "flanker_trim": 0.8665454110187072,
+      "stroop_ref": 0.7386425662111843,
+      "stroop_trim": 0.7034214835503361,
+      "flanker_delta": -0.07084687600562312,
+      "stroop_delta": -0.035221082660848224,
+      "interaction": -0.03562579334477489,
+      "ci95": [
+        -0.2683025235331616,
+        0.12898704782346085
+      ],
+      "finite_replicates": 10000
+    }
+  },
+  "source": "EPIC, public OSF jk9nb; independent research programme",
+  "source_people": 9,
+  "excluded_people": 0,
+  "verified_source_files": 72,
+  "selected_ordinals": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "scope": "Exploratory external within-person repeat variation and tiny-n paired ICC",
+  "criterion": "Not measured in accessible source subset",
+  "calendar_lag": "Not established; author workbook maps ordinal task sessions to native runs",
+  "publication_exclusion": "All public people satisfying fixed eligibility; author-exclusion identity not assumed"
+}

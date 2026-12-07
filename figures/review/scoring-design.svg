@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title description">
+<title id="title">Reaction-time scoring and retest design</title><desc id="description">Illustrative Flanker and Stroop stimuli, the same scoring rules in two sessions, and a matched-person comparison of changes in absolute agreement. No empirical values are depicted.</desc>
+<rect width="1000" height="420" rx="20" fill="#f8faf9"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#193739">
+<text x="35" y="46" font-size="26" font-weight="bold">One scoring decision. Two cognitive tasks.</text>
+<text x="35" y="73" font-size="15" fill="#526669">Illustrative stimuli and analysis design, not participant data</text>
+<g stroke="#cbd9d7" fill="#ffffff"><rect x="35" y="100" width="290" height="215" rx="12"/><rect x="355" y="100" width="290" height="215" rx="12"/><rect x="675" y="100" width="290" height="215" rx="12"/></g>
+<g font-size="17" font-weight="bold"><text x="55" y="131">01 / Cognitive interference</text><text x="375" y="131">02 / Fixed scoring</text><text x="695" y="131">03 / Retest agreement</text></g>
+<text x="55" y="166" font-size="14">Flanker · respond to center arrow</text>
+<text x="180" y="204" font-size="30" text-anchor="middle" fill="#08756c">← ← → ← ←</text>
+<text x="55" y="241" font-size="14">Stroop · respond to ink color</text>
+<text x="180" y="280" font-weight="bold" font-size="30" fill="#2470a0" text-anchor="middle">RED</text>
+<text x="375" y="165" font-size="14">Correct trials · 200–2,000 ms</text>
+<rect x="375" y="183" width="250" height="35" rx="5" fill="#eaf3f1"/><text x="500" y="206" text-anchor="middle" font-size="15">Arithmetic mean</text>
+<rect x="375" y="229" width="250" height="35" rx="5" fill="#eaf3f1"/><text x="500" y="252" text-anchor="middle" font-size="15">10% trim at each tail</text>
+<text x="500" y="288" text-anchor="middle" font-size="14">Incongruent − congruent</text>
+<text x="695" y="169" font-size="15">Same people at both waves</text>
+<g fill="#eaf3f1"><rect x="695" y="186" width="108" height="36" rx="5"/><rect x="837" y="186" width="108" height="36" rx="5"/></g>
+<g font-size="14" text-anchor="middle"><text x="749" y="209">Wave 1</text><text x="891" y="209">Wave 2</text></g>
+<path d="M807 204 H833" stroke="#08756c" stroke-width="2"/><text x="820" y="252" text-anchor="middle" font-size="16" font-weight="bold">ICC(A,1)</text><text x="820" y="280" text-anchor="middle" font-size="13">Compare gains within cohort</text>
+<path d="M330 207 H350 M650 207 H670" stroke="#08756c" stroke-width="2"/>
+<rect x="35" y="337" width="930" height="51" rx="8" fill="#193739"/>
+<text x="500" y="369" text-anchor="middle" font-size="17" fill="#ffffff">Better agreement does not necessarily mean better construct validity.</text>
+</g></svg>
