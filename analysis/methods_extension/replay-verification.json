@@ -1,0 +1,8 @@
+{
+  "phase2/results/independent_audit.json": "numerically_equal_at_1e-10",
+  "phase2/results/phase2.json": "numerically_equal_at_1e-10",
+  "phase3/results/dmcc.json": "numerically_equal_at_1e-10",
+  "phase3/results/paired.json": "numerically_equal_at_1e-10",
+  "results/external_hedge.json": "numerically_equal_at_1e-10",
+  "results/primary.json": "numerically_equal_at_1e-10"
+}

@@ -17,3 +17,7 @@
 ## 2026-12-04 | independent review candidate
 - Curated private snapshot, source byte fingerprints, independent EPIC/Enkavi replay and offline checks.
 - Reconciled bibliographic metadata, screened source rights, proposed scoped but inactive MIT.
+
+## 2026-12-07 | focused methods extension
+- Disclosed the fixed private protocol and scope amendment, all trim and budget settings, paired agreement metrics, descriptive pooling and four aggregate figures.
+- Replayed six historical outputs and preserved all 88 source fingerprints. No new independent cohort, new license or participant-level data.
