@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-07 | scoped code licensing
+- Activated MIT for original contributions in 18 explicitly listed Python files, limited to rights held by the repository owner. No data, figures, results, manuscript or third-party rights are granted. README and current licensing notices updated; scientific outputs unchanged.
+
 ## 2026-12-07 | public portfolio snapshot
 - Exported a new independent Git history from the curated review candidate; no private history, e-mail, raw data or review materials transferred.
 - Clarified public inspection scope, code-license status and unresolved source/ethics/author issues; excluded internal cover-letter, deposit and license-approval drafts.

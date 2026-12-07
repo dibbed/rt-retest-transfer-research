@@ -1,6 +1,6 @@
 # Citation and attribution
 
-This is a publicly viewable exploratory research snapshot, not a peer-reviewed publication. Cite the source studies listed in [the bibliography](manuscript/references.bib) when using their data or methods. If referencing this snapshot itself, identify its title, repository URL, exact commit and access date. Do not assign a scientific author list, DOI, institutional affiliation or software license before human approval.
+This is a publicly viewable exploratory research snapshot, not a peer-reviewed publication. Cite the source studies listed in [the bibliography](manuscript/references.bib) when using their data or methods. If referencing this snapshot itself, identify its title, repository URL, exact commit and access date. Do not assign a scientific author list, DOI or institutional affiliation before human approval. The [scoped MIT code license](LICENSE.md) does not determine scholarly authorship.
 
 Project title: RT Retest Transfer. Version status: review candidate. The owner account maintains the repository; account ownership does not establish academic authorship. See [AI disclosure and release gates](docs/RELEASE_STATUS.md).
 

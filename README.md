@@ -6,6 +6,8 @@
 
 Does removing the fastest 10% and slowest 10% of responses within each condition improve agreement between two test sessions, and does that improvement differ between Stroop and Flanker? This repository contains analysis code, aggregate evidence, fixed exploratory protocols and reproducibility checks. No participant-level data are bundled. The aim is to make the reasoning and computations inspectable, not to claim that trimming always improves measurement.
 
+[MIT license for selected original code](LICENSE.md) · [License scope](docs/LICENSING_SCOPE.md)
+
 **Main finding:** All four original 10% contrasts favor Flanker in point estimates, but all four within-cohort simultaneous intervals include zero. Exploratory pooled contrast .073 [−.024, .170] (modified Hartung–Knapp; independence assumed). No universal improvement or validated alternative rule.
 
 [New sensitivity report and four figures](analysis/METHODS_EXTENSION_RESULTS.md) · [Data-source screening](analysis/METHODS_SOURCE_SCREEN.md)
@@ -53,6 +55,6 @@ These are offline checks and synthetic tests, not independent human validation. 
 - [Phase 1 protocol](research_protocol/PROTOCOL_v0.1.md), [Phase 2 protocol](phase2/PROTOCOL.md), [Phase 3 protocol](phase3/PROTOCOL.md), [EPIC protocol](analysis/EPIC_PROTOCOL.md)
 - [Data provenance and rights](docs/DATA_AND_GOVERNANCE.md), [citation](CITATION.md), [Persian summary](README.fa.md)
 
-The contribution is a bounded test of a scoring decision, not a new estimator. No journal approval, public registration, code license grant or human scientific endorsement is claimed.
+The contribution is a bounded test of a scoring decision, not a new estimator. No journal approval, public registration or human scientific endorsement is claimed.
 
-**Research governance:** [Release scope, AI disclosure and outstanding approvals](docs/RELEASE_STATUS.md) · [Rights](docs/RIGHTS_AUDIT.md) · [References](docs/REFERENCE_AUDIT.md) · [Security](docs/FINAL_SECURITY_REVIEW.md) · [Code licensing](docs/LICENSING_SCOPE.md) · [Change history](CHANGELOG.md). The three exact Enkavi v17.0 tables are CC BY 4.0 with required source attribution; other source terms and ethics remain under review. Public inspection is not a general open-source license grant.
+**Research governance:** [Release scope, AI disclosure and outstanding approvals](docs/RELEASE_STATUS.md) · [Rights](docs/RIGHTS_AUDIT.md) · [References](docs/REFERENCE_AUDIT.md) · [Security](docs/FINAL_SECURITY_REVIEW.md) · [Code licensing](docs/LICENSING_SCOPE.md) · [Change history](CHANGELOG.md). The three exact Enkavi v17.0 tables are CC BY 4.0 with required source attribution; other source terms and ethics remain under review. The scoped MIT grant covers only the code listed in LICENSE.md, not the research data or text.

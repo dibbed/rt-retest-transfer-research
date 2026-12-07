@@ -1,0 +1,79 @@
+{
+  "license": "MIT",
+  "grant_date": "2026-12-07",
+  "scope": "Original contributions in listed files, only to the extent of rights held by dibbed; other rights and all unlisted paths excluded",
+  "files": [
+    {
+      "path": "analysis/aggregate_diagnostics.py",
+      "sha256": "9ac2f3c0bd0a50161085f150022ac3a265ebba2eb95b2228be63ba2da0d4f47e"
+    },
+    {
+      "path": "analysis/methods_extension/__init__.py",
+      "sha256": "ebb7787c8dc74e7692fb439b3974b78f465b01f273b7a376824a5a0e22017c49"
+    },
+    {
+      "path": "analysis/methods_extension/render.py",
+      "sha256": "24aae3d5e2732fa085dea3397812d440d16cf5b6ad15a30f6b49bf0b1da6b5f6"
+    },
+    {
+      "path": "analysis/methods_extension/run.py",
+      "sha256": "c78e3318b7720d53b8a7e3b91261964197ce3e512849cc81ec1cab0f0fb6b455"
+    },
+    {
+      "path": "analysis/planning.py",
+      "sha256": "5363bcdba130dd502b5dc99238ac8a60faddde252c8cbedc55e5cb662c8adb0a"
+    },
+    {
+      "path": "analysis/validation.py",
+      "sha256": "bb8387031f7ba68119323dc81017dfea516e8c7a3bc22113ef3eabb33bfa4c23"
+    },
+    {
+      "path": "phase3/simulation/rt_synthetic_mechanisms/extension/run.py",
+      "sha256": "c94fed299cd3d64cb8ce14f3ce19c0267e20fc77d1a4dfdbf9fd7befb32c2700"
+    },
+    {
+      "path": "phase3/simulation/rt_synthetic_mechanisms/simulate.py",
+      "sha256": "33af087be2d6084f85c1d38e1c2cff03486e98f3a359746354f2fa021cfcf574"
+    },
+    {
+      "path": "phase3/simulation/rt_synthetic_mechanisms/test_simulate.py",
+      "sha256": "5c86a28b56cc7d424a59297aa5e50203fdbc3a1a0e057d306532cc7b06c3e9d2"
+    },
+    {
+      "path": "scripts/check_statistics.py",
+      "sha256": "b2e6f3cd86c69f1d1cfb5399f15a0e577526c64bed7d279e48da950479696933"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "sha256": "ba97b8858d69e1c7f317a325b4ef93eff396bbf6b5c3af4db4a1682a6d275adb"
+    },
+    {
+      "path": "tests/test_epic_extension.py",
+      "sha256": "fe09062a445ba91cc860a4a8f7288a13aad3021db7d29725784f1a430e494272"
+    },
+    {
+      "path": "tests/test_methods_extension.py",
+      "sha256": "ac5fdc269d99b8050c15d42fd9c3aba3cf711441c692bd4237a6cc4c07b9026b"
+    },
+    {
+      "path": "tests/test_phase2.py",
+      "sha256": "9469c730adcaf581653ef5266073ee45cd455eb20c9b528418b2a4bceb6aace7"
+    },
+    {
+      "path": "tests/test_phase3.py",
+      "sha256": "0334320f3d635f934231af31b5031ac5a61eec7c8c9a868398090920672c70a9"
+    },
+    {
+      "path": "tests/test_review_tools.py",
+      "sha256": "891acac581904a21a13c43ede959dddd055e9feaaf1e568e2c4d219065676bdb"
+    },
+    {
+      "path": "tests/test_statistics_audit.py",
+      "sha256": "16d874da729e93589b0a14114683f47d47e16bca96255bba16ba5dfbb761d1cf"
+    },
+    {
+      "path": "tests/test_validation_extension.py",
+      "sha256": "b7935658b5ffd0e6e6af83cbc2250633ba3b494ba3a53575d1b00715b4368a4e"
+    }
+  ]
+}
